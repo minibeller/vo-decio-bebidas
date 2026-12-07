@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vodeciobebidas.com.br/sitemap.xml
